@@ -10,8 +10,8 @@ int main() {
     cout << "Enter a string: ";
     cin >> str;
 
-    for (char ch : str) {
-        s.push(ch);
+    for (int i = 0; i < str.length(); i++) {
+        s.push(str[i]);
     }
 
     while (!s.empty()) {
